@@ -1,0 +1,13 @@
+{
+  "name": "nexora-hr-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "mvn -U -f backend/pom.xml spring-boot:run -Dspring-boot.run.profiles=local",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test",
+    "lint": "npm --prefix frontend run lint"
+  }
+}

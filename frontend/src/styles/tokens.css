@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Deep Indigo-Violet Brand Scale (#5B4BFF at 600) */
+  --brand-50: 243 242 255;
+  --brand-100: 231 229 255;
+  --brand-200: 210 206 255;
+  --brand-300: 178 171 255;
+  --brand-400: 138 125 255;
+  --brand-500: 109 92 255;
+  --brand-600: 91 75 255;
+  --brand-700: 74 56 227;
+  --brand-800: 61 46 190;
+  --brand-900: 51 40 154;
+  --brand-950: 31 23 105;
+
+  /* Electric Cyan Accent */
+  --accent-400: 34 211 238;
+  --accent-500: 6 182 212;
+  --accent-600: 8 145 178;
+
+  /* Warm Neutral Light Surfaces */
+  --surface-0: 255 255 255;
+  --surface-1: 248 249 252;
+  --surface-2: 241 244 249;
+  --surface-border: 226 232 240;
+
+  /* Ink */
+  --ink-primary: 15 23 42;
+  --ink-secondary: 71 85 105;
+  --ink-muted: 100 116 139;
+}
+
+.dark {
+  --brand-50: 31 23 105;
+  --brand-100: 51 40 154;
+  --brand-500: 129 116 255;
+  --brand-600: 109 92 255;
+  --brand-700: 138 125 255;
+
+  --surface-0: 17 20 30;
+  --surface-1: 11 13 20;
+  --surface-2: 25 30 44;
+  --surface-border: 38 45 64;
+
+  --ink-primary: 241 245 249;
+  --ink-secondary: 177 188 206;
+  --ink-muted: 132 146 168;
+}
+
+@layer base {
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid rgb(var(--brand-600));
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

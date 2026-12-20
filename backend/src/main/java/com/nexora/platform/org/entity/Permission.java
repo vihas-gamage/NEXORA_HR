@@ -1,0 +1,40 @@
+package com.nexora.platform.org.entity;
+
+import jakarta.persistence.*;
+import java.util.UUID;
+
+@Entity
+@Table(name = "permissions")
+public class Permission {
+
+    @Id
+    private UUID id;
+
+    @Column(nullable = false, unique = true, length = 96)
+    private String code;
+
+    @Column(nullable = false, length = 48)
+    private String module;
+
+    @Column(nullable = false, length = 48)
+    private String resource;
+
+    @Column(nullable = false, length = 48)
+    private String action;
+
+    @Column(nullable = false)
+    private String description;
+
+    public UUID getId() { return id; }
+    public void setId(UUID id) { this.id = id; }
+    public String getCode() { return code; }
+    public void setCode(String code) { this.code = code; }
+    public String getModule() { return module; }
+    public void setModule(String module) { this.module = module; }
+    public String getResource() { return resource; }
+    public void setResource(String resource) { this.resource = resource; }
+    public String getAction() { return action; }
+    public void setAction(String action) { this.action = action; }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+}
